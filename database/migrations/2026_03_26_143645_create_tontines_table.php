@@ -19,7 +19,7 @@ return new class extends Migration
             $table->date('date_debut');
             $table->date('date_fin');
             $table->integer('nombre_tours');
-            $table->enum('etat', ['active', 'terminee', 'suspendue'])->default('active'); 
+            $table->enum('statut', ['active', 'terminee', 'suspendue'])->default('active'); 
             $table->timestamps();
         });
     }
