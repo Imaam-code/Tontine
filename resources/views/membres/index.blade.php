@@ -27,7 +27,7 @@
                 <td>{{ $membre->email }}</td>
                 <td>{{ $membre->telephone }}</td>
                 <td>{{ $membre->date_inscription->format('d/m/Y') }}</td>
-                <td>{{ $membre->statut }}</td>
+               
                 <td>
                     <span class="badge bg-{{ $membre->est_actif ? 'success' : 'danger' }}">
                         {{ $membre->est_actif ? 'Actif' : 'Inactif' }}

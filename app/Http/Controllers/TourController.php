@@ -71,7 +71,7 @@ class TourController extends Controller
     }
 
     // Méthode pour afficher le prochain bénéficiaire d'une tontine
-    public function prochainBeneficiaire(Tontine)
+    public function prochainBeneficiaire(Tontine $tontine)
     {
         $prochainTour = $tontine->tours()->where('statut', 'a_venir')->orderBy('date_tour')->first();
 
